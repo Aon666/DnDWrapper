@@ -1,0 +1,1 @@
+Wrapper for the DnD 5E Api. ATM just for Spells
